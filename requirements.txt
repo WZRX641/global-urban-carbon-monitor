@@ -1,0 +1,19 @@
+# 全球城市碳排放分析与可视化 —— 统一依赖
+# Python >= 3.10
+
+# 数据处理与科学计算
+pandas>=2.0,<3
+numpy>=1.23
+scipy>=1.10
+
+# 聚类与预测
+scikit-learn>=1.2
+matplotlib>=3.6
+pyyaml>=6.0
+
+# 交互可视化网页
+streamlit>=1.30
+plotly>=5.18
+
+# 单元测试
+pytest>=7.4
